@@ -7,9 +7,9 @@
 # Testing
 /coverage
 
-# Next.js
-/.next/
-/out/
+# Gatsby
+/.cache/
+/public
 
 # Production
 /build
@@ -27,12 +27,8 @@ yarn-error.log*
 .env*.local
 .env
 
-# Vercel
-.vercel
-
 # TypeScript
 *.tsbuildinfo
-next-env.d.ts
 
 # Logs
 logs
